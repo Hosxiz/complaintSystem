@@ -5,6 +5,7 @@
 // สไตล์ Executive Dashboard: การ์ด KPI 4 ช่อง, แท็บสลับหน้าจอ (คิวงาน / หมวดหมู่ / สิทธิ์ผู้ใช้)
 // ==============================================================================
 import { useState, useMemo } from 'react'
+import Link from 'next/link'
 import AdminTicketQueue from '@/components/admin/AdminTicketQueue'
 import CategoryManager from '@/components/admin/CategoryManager'
 import UserRoleManager from '@/components/admin/UserRoleManager'
@@ -23,6 +24,7 @@ import {
   CheckCircle2,
   Sparkles,
   Star,
+  Home,
 } from 'lucide-react'
 
 export default function AdminDashboardClient({
@@ -108,6 +110,18 @@ export default function AdminDashboardClient({
         </div>
 
         <div className="flex items-center gap-2.5 self-start md:self-auto">
+          {/* 🏠 ปุ่มกลับหน้าหลักเว็บไซต์ */}
+          <Link
+            href="/"
+            className="flex items-center gap-1.5 px-3.5 py-2.5 bg-white hover:bg-slate-50 border border-slate-200/90 rounded-2xl text-xs font-bold text-slate-700 shadow-xs hover:shadow transition group"
+            title="กลับสู่หน้าหลักเว็บไซต์คณะ (Landing Page)"
+          >
+            <div className="w-7 h-7 rounded-xl bg-slate-100 group-hover:bg-blue-600 group-hover:text-white text-slate-600 flex items-center justify-center transition-colors">
+              <Home className="w-4 h-4" />
+            </div>
+            <span className="hidden sm:inline">หน้าหลัก</span>
+          </Link>
+
           {/* 🍔 ตัวกรองวันที่แบบ Slide-over Drawer Burger Menu */}
           <DateFilterBurgerDrawer
             activeFilter={dateFilter}

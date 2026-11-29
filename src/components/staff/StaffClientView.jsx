@@ -44,7 +44,9 @@ import {
   BarChart3,
   ChevronRight,
   SlidersHorizontal,
+  Home,
 } from 'lucide-react'
+import Link from 'next/link'
 
 export default function StaffClientView({ initialTickets = [], staffProfile }) {
   const router = useRouter()
@@ -368,8 +370,13 @@ export default function StaffClientView({ initialTickets = [], staffProfile }) {
             {/* Breadcrumb & Section Name */}
             <div>
               <div className="flex items-center gap-1.5 text-[11px] font-bold text-slate-400">
+                <Link href="/" className="hover:text-blue-600 transition flex items-center gap-1">
+                  <Home className="w-3 h-3" />
+                  <span>หน้าหลัก</span>
+                </Link>
+                <ChevronRight className="w-3 h-3 text-slate-300" />
                 <span>Staff Portal</span>
-                <ChevronRight className="w-3 h-3" />
+                <ChevronRight className="w-3 h-3 text-slate-300" />
                 <span className="text-blue-600 font-extrabold">
                   {activeNav === 'dashboard'
                     ? 'Dashboard'

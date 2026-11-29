@@ -54,8 +54,12 @@ export default function StaffSidebar({
       >
         {/* 1. Header with Logo & Collapse Toggle */}
         <div className="h-18 px-4 flex items-center justify-between border-b border-slate-100">
-          <div className="flex items-center gap-3 overflow-hidden">
-            <div className="w-10 h-10 rounded-2xl bg-amber-50/80 border border-amber-200/60 p-1 flex items-center justify-center shrink-0 shadow-xs">
+          <Link
+            href="/"
+            title="คลิกเพื่อกลับหน้าหลัก (Landing Page)"
+            className="flex items-center gap-3 overflow-hidden group/logo hover:opacity-90 transition"
+          >
+            <div className="w-10 h-10 rounded-2xl bg-amber-50/80 border border-amber-200/60 p-1 flex items-center justify-center shrink-0 shadow-xs group-hover/logo:scale-105 transition-transform">
               <Image
                 src="/logo.png"
                 alt="SCI-TECH Logo"
@@ -65,9 +69,9 @@ export default function StaffSidebar({
               />
             </div>
             {!isCollapsed && (
-              <div className="min-w-0 transition-opacity duration-200">
+              <div className="min-w-0 transition-opacity duration-200 text-left">
                 <div className="flex items-center gap-1.5">
-                  <span className="font-black text-sm text-slate-900 tracking-tight block truncate">
+                  <span className="font-black text-sm text-slate-900 tracking-tight block truncate group-hover/logo:text-blue-600 transition-colors">
                     SCI-TECH VOICE
                   </span>
                 </div>
@@ -76,7 +80,7 @@ export default function StaffSidebar({
                 </span>
               </div>
             )}
-          </div>
+          </Link>
 
           {/* Desktop Collapse Toggle (< / >) */}
           <button

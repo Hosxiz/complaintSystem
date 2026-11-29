@@ -18,6 +18,7 @@ import {
   ShieldAlert,
   KeyRound,
   UserPen,
+  Home,
 } from 'lucide-react'
 
 export default function Navbar({ profile }) {
@@ -43,14 +44,15 @@ export default function Navbar({ profile }) {
         <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
           <div className="flex items-center gap-6">
             <Link
-              href={role === 'staff' ? '/staff' : role === 'admin' ? '/admin' : '/dashboard'}
+              href="/"
+              title="คลิกเพื่อกลับสู่หน้าหลักเว็บไซต์คณะ (Landing Page)"
               className="flex items-center gap-2.5 group"
             >
               <div className="w-10 h-10 bg-white border border-slate-200/80 rounded-xl flex items-center justify-center shadow-sm overflow-hidden p-1 group-hover:scale-105 transition-transform">
                 <img src="/logo.png" alt="SCI-TECH Logo" className="w-full h-full object-contain" />
               </div>
               <div>
-                <span className="font-extrabold text-slate-800 text-sm tracking-tight block">
+                <span className="font-extrabold text-slate-800 text-sm tracking-tight block group-hover:text-blue-600 transition-colors">
                   SCI-TECH <span className="text-blue-600 font-black">VOICE</span>
                 </span>
                 <span className="text-[10px] text-slate-400 font-medium block">
@@ -61,6 +63,14 @@ export default function Navbar({ profile }) {
 
             {/* 🚪 เมนูนำทางแบบแยกสิทธิ์ชัดเจน (Strict Role Separation) */}
             <div className="hidden md:flex items-center gap-1.5 pl-2 border-l border-slate-200">
+              {/* 🏠 ปุ่มกลับหน้าหลักเว็บไซต์ */}
+              <Link
+                href="/"
+                className="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition flex items-center gap-1.5"
+              >
+                <Home className="w-3.5 h-3.5" />
+                <span>หน้าหลัก</span>
+              </Link>
 
               {/* 1. เฉพาะ User ทั่วไป และ Admin เท่านั้นที่เห็นหน้าส่งเรื่อง (/dashboard) */}
               {role !== 'staff' && (
