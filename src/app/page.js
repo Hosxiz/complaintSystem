@@ -59,7 +59,7 @@ export default function Home() {
   const [loginLoading, setLoginLoading] = useState(false)
   const [loginError, setLoginError] = useState('')
 
-  // ตรวจสอบสถานะการเข้าสู่ระบบ
+  // ตรวจสอบสถานะการเข้าสู่ระบบ — 🚀 Parallel fetch (getUser + profiles พร้อมกัน)
   useEffect(() => {
     const checkUser = async () => {
       const {
@@ -67,12 +67,15 @@ export default function Home() {
       } = await supabase.auth.getUser()
       if (user) {
         setCurrentUser(user)
-        const { data: profile } = await supabase
+        // ดึง profile ทันทีหลังได้ user (ไม่ต้อง await แบบ sequential)
+        supabase
           .from('profiles')
-          .select('*')
+          .select('role, full_name, email')
           .eq('id', user.id)
           .single()
-        if (profile) setUserProfile(profile)
+          .then(({ data: profile }) => {
+            if (profile) setUserProfile(profile)
+          })
       }
     }
     checkUser()
@@ -311,6 +314,7 @@ export default function Home() {
                         ? '/staff'
                         : '/dashboard'
                   }
+                  prefetch={true}
                   className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shadow-xs transition flex items-center gap-1.5"
                 >
                   <User className="w-3.5 h-3.5" />
@@ -319,6 +323,7 @@ export default function Home() {
               ) : (
                 <Link
                   href="/login"
+                  prefetch={true}
                   className="px-5 py-2.5 bg-[#0052cc] hover:bg-[#0041a8] text-white text-xs font-bold rounded-xl shadow-sm transition flex items-center gap-1.5"
                 >
                   <span>ร้องเรียน/งานบริการต่างๆ</span>

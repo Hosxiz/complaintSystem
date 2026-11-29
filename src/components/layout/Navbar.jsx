@@ -66,6 +66,7 @@ export default function Navbar({ profile }) {
               {/* 🏠 ปุ่มกลับหน้าหลักเว็บไซต์ */}
               <Link
                 href="/"
+                prefetch={true}
                 className="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition flex items-center gap-1.5"
               >
                 <Home className="w-3.5 h-3.5" />
@@ -76,6 +77,7 @@ export default function Navbar({ profile }) {
               {role !== 'staff' && (
                 <Link
                   href="/dashboard"
+                  prefetch={true}
                   className="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition flex items-center gap-1.5"
                 >
                   <LayoutDashboard className="w-3.5 h-3.5" />
@@ -87,6 +89,7 @@ export default function Navbar({ profile }) {
               {(role === 'staff' || role === 'admin') && (
                 <Link
                   href="/staff"
+                  prefetch={true}
                   className="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-700 bg-amber-50/60 hover:bg-amber-100/70 border border-amber-200/60 transition flex items-center gap-1.5"
                 >
                   <Wrench className="w-3.5 h-3.5 text-amber-600" />
@@ -98,6 +101,7 @@ export default function Navbar({ profile }) {
               {role === 'admin' && (
                 <Link
                   href="/admin"
+                  prefetch={true}
                   className="px-3 py-1.5 rounded-lg text-xs font-bold text-blue-700 bg-blue-50 hover:bg-blue-100/80 transition flex items-center gap-1.5 shadow-sm"
                 >
                   <ShieldAlert className="w-3.5 h-3.5 text-blue-600" />
