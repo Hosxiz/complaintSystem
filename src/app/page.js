@@ -314,7 +314,7 @@ export default function Home() {
                   className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shadow-xs transition flex items-center gap-1.5"
                 >
                   <User className="w-3.5 h-3.5" />
-                  <span>เข้าสู่ห้องทำงาน ({userProfile?.role || 'User'})</span>
+                  <span>เริ่มต้นใช้งาน ({userProfile?.role || 'User'})</span>
                 </Link>
               ) : (
                 <Link
@@ -904,7 +904,7 @@ export default function Home() {
       {/* ============================================================================== */}
       <div className="fixed bottom-5 right-5 z-40 flex items-center gap-2">
         <a
-          href="#track-section"
+          href="/dashboard"
           className="bg-amber-500 hover:bg-amber-600 text-slate-950 font-black text-xs px-3.5 py-2.5 rounded-2xl shadow-lg transition flex items-center gap-2 border border-amber-300"
         >
           <Sparkles className="w-4 h-4 text-slate-950" />
