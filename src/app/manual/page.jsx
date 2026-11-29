@@ -439,7 +439,7 @@ export default function ManualPage() {
                 <span className="text-xs font-bold text-white">ต้องการความช่วยเหลือเพิ่มเติม?</span>
               </div>
               <p className="text-[11px] text-slate-300 leading-relaxed">
-                หน่วยงานบริการเทคโนโลยีสารสนเทศ คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยสวนดุสิต
+                หน่วยงาน-
               </p>
               <div className="pt-1 text-[11px] text-blue-300 font-mono">
                 📞 โทรศัพท์: -

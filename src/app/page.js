@@ -350,7 +350,7 @@ export default function Home() {
               <div className="space-y-2">
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight">
                   บริการด้วยใจ <br />
-                  <span className="text-[#0052cc]">เพื่อชาววิทย์-เทคโนฯ สวนดุสิต</span>
+                  <span className="text-[#0052cc]">SCI-TECH SUANDUSIT</span>
                 </h1>
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-xl">
                   ศูนย์รับเรื่องร้องเรียน ร้องทุกข์ และข้อเสนอแนะ คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยสวนดุสิต
@@ -796,35 +796,24 @@ export default function Home() {
             </h5>
             <ul className="space-y-1.5 text-slate-500">
               <li>
-                <a href="" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
+                <a href="https://scitech.dusit.ac.th/%e0%b8%9a%e0%b8%b8%e0%b8%84%e0%b8%a5%e0%b8%b2%e0%b8%81%e0%b8%a3%e0%b8%aa%e0%b8%b3%e0%b8%99%e0%b8%b1%e0%b8%81%e0%b8%87%e0%b8%b2%e0%b8%99/" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
                   <span>โครงสร้างและผู้บริหารคณะ</span>
                   <ExternalLink className="w-3 h-3 text-slate-300" />
                 </a>
               </li>
               <li>
-                <a href="" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
+                <a href="https://scitech.dusit.ac.th/%e0%b8%ab%e0%b8%a5%e0%b8%b1%e0%b8%81%e0%b8%aa%e0%b8%b9%e0%b8%95%e0%b8%a3%e0%b8%84%e0%b8%93%e0%b8%b0%e0%b8%a7%e0%b8%b4%e0%b8%97%e0%b8%a2%e0%b9%8c/" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
                   <span>9 หลักสูตรสาขาวิชา</span>
                   <ExternalLink className="w-3 h-3 text-slate-300" />
                 </a>
               </li>
               <li>
-                <a href="" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
+                <a href="https://scitech.dusit.ac.th/category/%e0%b8%82%e0%b9%88%e0%b8%b2%e0%b8%a7%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b8%8a%e0%b8%b2%e0%b8%aa%e0%b8%b1%e0%b8%a1%e0%b8%9e%e0%b8%b1%e0%b8%99%e0%b8%98%e0%b9%8c/" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
                   <span>ข่าวสาร/กิจกรรมของคณะ</span>
                   <ExternalLink className="w-3 h-3 text-slate-300" />
                 </a>
               </li>
-              <li>
-                <a href="" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
-                  <span>คำสั่ง/ประกาศคณะ</span>
-                  <ExternalLink className="w-3 h-3 text-slate-300" />
-                </a>
-              </li>
-              <li>
-                <a href="" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
-                  <span>สรุปผลการดำเนินงาน</span>
-                  <ExternalLink className="w-3 h-3 text-slate-300" />
-                </a>
-              </li>
+
             </ul>
           </div>
 
@@ -847,13 +836,13 @@ export default function Home() {
                 </a>
               </li>
               <li>
-                <a href="https://sdu.ac.th" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
+                <a href="#" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
                   <span>แบบสำรวจความพึงพอใจการให้บริการ</span>
                   <ExternalLink className="w-3 h-3 text-slate-300" />
                 </a>
               </li>
               <li>
-                <a href="https://sdu.ac.th" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
+                <a href="https://www.facebook.com/SDU.Student.Affairs.2559/?locale=th_TH" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
                   <span>กองพัฒนานักศึกษา</span>
                   <ExternalLink className="w-3 h-3 text-slate-300" />
                 </a>
@@ -864,7 +853,7 @@ export default function Home() {
                 </Link>
               </li>
               <li>
-                <a href="https://sci.dusit.ac.th" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
+                <a href="#" target="_blank" rel="noreferrer" className="hover:text-blue-600 flex items-center gap-1 transition">
                   <span>นโยบายคุ้มครองข้อมูลส่วนบุคคล (PDPA)</span>
                   <ExternalLink className="w-3 h-3 text-slate-300" />
                 </a>
