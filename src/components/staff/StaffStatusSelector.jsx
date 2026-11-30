@@ -48,11 +48,10 @@ export default function StaffStatusSelector({ ticketId, currentStatus, onStatusC
           key={opt.value}
           onClick={() => handleUpdate(opt.value)}
           disabled={loading}
-          className={`px-3 py-1 text-xs font-semibold rounded-lg border transition flex items-center gap-1 ${
-            status === opt.value
+          className={`px-3 py-1 text-xs font-semibold rounded-lg border transition flex items-center gap-1 ${status === opt.value
               ? `${opt.color} ring-2 ring-blue-500`
               : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'
-          }`}
+            }`}
         >
           {loading && status === opt.value ? (
             <Loader2 className="w-3 h-3 animate-spin" />

@@ -354,8 +354,8 @@ export default function Home() {
               {/* ข้อความหลักตัวโตแบบ Ref ศูนย์ดำรงธรรม */}
               <div className="space-y-2">
                 <h1 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight">
-                  บริการด้วยใจ <br />
-                  <span className="text-[#0052cc]">SCI-TECH SUANDUSIT</span>
+                  ระบบบริหารจัดการเรื่องร้องเรียน <br />
+                  <span className="text-[#0052cc]">คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยสวนดุสิต</span>
                 </h1>
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-xl">
                   ศูนย์รับเรื่องร้องเรียน ร้องทุกข์ และข้อเสนอแนะ คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยสวนดุสิต
@@ -580,7 +580,7 @@ export default function Home() {
                   <>
                     <div className="border-b-2 border-amber-400 pb-2">
                       <h2 className="text-lg sm:text-xl font-black text-slate-900 tracking-tight">
-                        เข้าสู่ระบบเพื่อส่งเรื่องร้องเรียน
+                        เข้าสู่ระบบ / ลงทะเบียนผู้ใช้
                       </h2>
                     </div>
 
@@ -683,7 +683,7 @@ export default function Home() {
                           href="/login"
                           className="font-bold text-blue-600 hover:underline"
                         >
-                          ลงทะเบียนผู้ใช้งานใหม่
+                          ลงทะเบียนผู้ใช้
                         </Link>
                       </span>
                     </div>

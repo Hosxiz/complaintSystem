@@ -120,11 +120,10 @@ export default function StaffSidebar({
                   onCloseMobile?.()
                 }}
                 title={isCollapsed ? 'ภาพรวมระบบ (Dashboard)' : undefined}
-                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold transition ${
-                  activeNav === 'dashboard'
+                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold transition ${activeNav === 'dashboard'
                     ? 'bg-blue-600 text-white shadow-sm shadow-blue-500/25'
                     : 'text-slate-600 hover:bg-slate-100/80 hover:text-slate-900'
-                } ${isCollapsed ? 'justify-center' : ''}`}
+                  } ${isCollapsed ? 'justify-center' : ''}`}
               >
                 <LayoutDashboard className="w-4 h-4 shrink-0" />
                 {!isCollapsed && <span>ภาพรวมระบบ (Dashboard)</span>}
@@ -137,11 +136,10 @@ export default function StaffSidebar({
                   onCloseMobile?.()
                 }}
                 title={isCollapsed ? 'สถิติและแนวโน้ม (Analytics)' : undefined}
-                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold transition ${
-                  activeNav === 'analytics'
+                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold transition ${activeNav === 'analytics'
                     ? 'bg-blue-600 text-white shadow-sm shadow-blue-500/25'
                     : 'text-slate-600 hover:bg-slate-100/80 hover:text-slate-900'
-                } ${isCollapsed ? 'justify-center' : ''}`}
+                  } ${isCollapsed ? 'justify-center' : ''}`}
               >
                 <BarChart3 className="w-4 h-4 shrink-0" />
                 {!isCollapsed && <span>สถิติและแนวโน้ม (Analytics)</span>}
@@ -154,23 +152,21 @@ export default function StaffSidebar({
                   onCloseMobile?.()
                 }}
                 title={isCollapsed ? 'กระดานจัดการคำร้อง (Tickets)' : undefined}
-                className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-bold transition ${
-                  activeNav === 'tickets'
+                className={`w-full flex items-center justify-between px-3 py-2.5 rounded-xl text-xs font-bold transition ${activeNav === 'tickets'
                     ? 'bg-blue-600 text-white shadow-sm shadow-blue-500/25'
                     : 'text-slate-600 hover:bg-slate-100/80 hover:text-slate-900'
-                } ${isCollapsed ? 'justify-center' : ''}`}
+                  } ${isCollapsed ? 'justify-center' : ''}`}
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <Kanban className="w-4 h-4 shrink-0" />
-                  {!isCollapsed && <span className="truncate">จัดการคำร้อง (Tickets)</span>}
+                  {!isCollapsed && <span className="truncate">จัดการเรื่องร้องเรียน</span>}
                 </div>
                 {!isCollapsed && pendingCount > 0 && (
                   <span
-                    className={`text-[10px] font-black px-2 py-0.5 rounded-full ${
-                      activeNav === 'tickets'
+                    className={`text-[10px] font-black px-2 py-0.5 rounded-full ${activeNav === 'tickets'
                         ? 'bg-white/20 text-white'
                         : 'bg-amber-100 text-amber-800'
-                    }`}
+                      }`}
                   >
                     {pendingCount}
                   </span>
@@ -197,9 +193,8 @@ export default function StaffSidebar({
                   onCloseMobile?.()
                 }}
                 title={isCollapsed ? 'ส่งออกรายงาน (CSV)' : undefined}
-                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 transition ${
-                  isCollapsed ? 'justify-center' : ''
-                }`}
+                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-emerald-50 hover:text-emerald-700 transition ${isCollapsed ? 'justify-center' : ''
+                  }`}
               >
                 <FileSpreadsheet className="w-4 h-4 shrink-0 text-emerald-600" />
                 {!isCollapsed && <span>ส่งออกรายงาน (Export CSV)</span>}
@@ -212,9 +207,8 @@ export default function StaffSidebar({
                   onCloseMobile?.()
                 }}
                 title={isCollapsed ? 'ประวัติการลบคำร้อง (Audit Logs)' : undefined}
-                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition ${
-                  isCollapsed ? 'justify-center' : ''
-                }`}
+                className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100/80 hover:text-slate-900 transition ${isCollapsed ? 'justify-center' : ''
+                  }`}
               >
                 <History className="w-4 h-4 shrink-0 text-slate-500" />
                 {!isCollapsed && <span>ประวัติการลบ (Audit Logs)</span>}
@@ -225,9 +219,8 @@ export default function StaffSidebar({
                 <Link
                   href="/admin"
                   title={isCollapsed ? 'ไปศูนย์ควบคุม Admin' : undefined}
-                  className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold text-indigo-600 hover:bg-indigo-50 transition ${
-                    isCollapsed ? 'justify-center' : ''
-                  }`}
+                  className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-xs font-bold text-indigo-600 hover:bg-indigo-50 transition ${isCollapsed ? 'justify-center' : ''
+                    }`}
                 >
                   <Shield className="w-4 h-4 shrink-0" />
                   {!isCollapsed && <span>ศูนย์ควบคุม Admin</span>}
@@ -241,9 +234,8 @@ export default function StaffSidebar({
         <div className="p-3 border-t border-slate-100 space-y-2">
           {/* Staff Profile Card */}
           <div
-            className={`flex items-center gap-2.5 p-2 rounded-xl bg-slate-50 border border-slate-200/60 ${
-              isCollapsed ? 'justify-center p-1.5' : ''
-            }`}
+            className={`flex items-center gap-2.5 p-2 rounded-xl bg-slate-50 border border-slate-200/60 ${isCollapsed ? 'justify-center p-1.5' : ''
+              }`}
           >
             <div className="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow-xs">
               {staffProfile?.full_name?.slice(0, 2).toUpperCase() || 'ST'}
@@ -264,9 +256,8 @@ export default function StaffSidebar({
             <Link
               href="/"
               title={isCollapsed ? 'กลับหน้าหลัก' : undefined}
-              className={`flex-1 flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-bold text-slate-500 hover:bg-slate-100 hover:text-slate-800 transition ${
-                isCollapsed ? 'justify-center' : ''
-              }`}
+              className={`flex-1 flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-bold text-slate-500 hover:bg-slate-100 hover:text-slate-800 transition ${isCollapsed ? 'justify-center' : ''
+                }`}
             >
               <Home className="w-4 h-4 shrink-0" />
               {!isCollapsed && <span>หน้าหลัก</span>}

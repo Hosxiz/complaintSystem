@@ -352,9 +352,8 @@ export default function StaffClientView({ initialTickets = [], staffProfile }) {
       {/* 2. Main Workspace (ปรับระยะขอบอัตโนมัติตามสถานะ Sidebar)                           */}
       {/* ============================================================================== */}
       <div
-        className={`flex-1 flex flex-col min-w-0 transition-all duration-300 ease-in-out ${
-          isSidebarCollapsed ? 'lg:pl-[76px]' : 'lg:pl-64'
-        }`}
+        className={`flex-1 flex flex-col min-w-0 transition-all duration-300 ease-in-out ${isSidebarCollapsed ? 'lg:pl-[76px]' : 'lg:pl-64'
+          }`}
       >
         {/* TopBar แถบนำทางด้านบน */}
         <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/80 px-4 sm:px-8 py-3.5 flex items-center justify-between gap-4 shadow-2xs">
@@ -381,8 +380,8 @@ export default function StaffClientView({ initialTickets = [], staffProfile }) {
                   {activeNav === 'dashboard'
                     ? 'Dashboard'
                     : activeNav === 'analytics'
-                    ? 'Analytics'
-                    : 'Tickets'}
+                      ? 'Analytics'
+                      : 'Tickets'}
                 </span>
               </div>
               <h2 className="text-base sm:text-lg font-black text-slate-900 tracking-tight">
@@ -409,22 +408,20 @@ export default function StaffClientView({ initialTickets = [], staffProfile }) {
               <div className="hidden sm:flex items-center bg-slate-100 p-1 rounded-2xl border border-slate-200/70">
                 <button
                   onClick={() => setViewMode('kanban')}
-                  className={`flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold transition cursor-pointer ${
-                    viewMode === 'kanban'
-                      ? 'bg-white text-blue-700 shadow-2xs'
-                      : 'text-slate-600 hover:text-slate-900'
-                  }`}
+                  className={`flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold transition cursor-pointer ${viewMode === 'kanban'
+                    ? 'bg-white text-blue-700 shadow-2xs'
+                    : 'text-slate-600 hover:text-slate-900'
+                    }`}
                 >
                   <Kanban className="w-3.5 h-3.5" />
                   <span>กระดาน</span>
                 </button>
                 <button
                   onClick={() => setViewMode('list')}
-                  className={`flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold transition cursor-pointer ${
-                    viewMode === 'list'
-                      ? 'bg-white text-blue-700 shadow-2xs'
-                      : 'text-slate-600 hover:text-slate-900'
-                  }`}
+                  className={`flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-bold transition cursor-pointer ${viewMode === 'list'
+                    ? 'bg-white text-blue-700 shadow-2xs'
+                    : 'text-slate-600 hover:text-slate-900'
+                    }`}
                 >
                   <List className="w-3.5 h-3.5" />
                   <span>ตาราง</span>
@@ -450,21 +447,12 @@ export default function StaffClientView({ initialTickets = [], staffProfile }) {
                       Staff Operational Desk
                     </span>
                   </div>
-                  <h1 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
-                    ยินดีต้อนรับ, {staffProfile?.full_name || 'เจ้าหน้าที่'} 👋
-                  </h1>
+
                   <p className="text-slate-500 text-xs sm:text-sm mt-1">
                     ศูนย์ปฏิบัติการจัดการเรื่องร้องเรียน คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยสวนดุสิต
                   </p>
                 </div>
 
-                <button
-                  onClick={() => setActiveNav('tickets')}
-                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl text-xs font-bold shadow-md shadow-blue-500/20 transition self-start sm:self-auto cursor-pointer"
-                >
-                  <Kanban className="w-4 h-4" />
-                  <span>เปิดกระดานจัดการเคส</span>
-                </button>
               </div>
 
               {/* สรุปสถิติ KPI การ์ด 4 ช่อง */}
@@ -943,7 +931,7 @@ export default function StaffClientView({ initialTickets = [], staffProfile }) {
         </main>
       </div>
 
-{/* ============================================================================== */}
+      {/* ============================================================================== */}
       {/* 6. Slide-over Detail Drawer: หน้าต่างเปิดจากขวาเพื่อจัดการเคสและสนทนา             */}
       {/* ============================================================================== */}
       {selectedTicket && (
@@ -1036,11 +1024,10 @@ export default function StaffClientView({ initialTickets = [], staffProfile }) {
                       {[1, 2, 3, 4, 5].map((s) => (
                         <Star
                           key={s}
-                          className={`w-3.5 h-3.5 ${
-                            s <= selectedTicket.rating
-                              ? 'text-amber-500 fill-amber-400'
-                              : 'text-slate-200'
-                          }`}
+                          className={`w-3.5 h-3.5 ${s <= selectedTicket.rating
+                            ? 'text-amber-500 fill-amber-400'
+                            : 'text-slate-200'
+                            }`}
                         />
                       ))}
                       <span className="text-xs font-black text-amber-800 ml-1">
